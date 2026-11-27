@@ -1,0 +1,87 @@
+body {
+    background-color: #f8f6f2;
+    color: #333;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+.menu {
+    background-color: #172b46;
+    padding: 15px 0;
+}
+
+.navbar-brand {
+    color: white;
+    font-size: 23px;
+}
+
+.nav-link {
+    font-size: 15px;
+}
+
+.nav-link:hover {
+    color: #d6b77a !important;
+}
+
+.botao {
+    background-color: #172b46;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+}
+
+.botao:hover {
+    background-color: #b18a52;
+    color: white;
+}
+
+.preco {
+    color: #b18a52;
+    font-weight: bold;
+}
+
+footer {
+    background-color: #172b46;
+    color: white;
+    margin-top: 50px;
+    padding: 15px;
+}
+
+.inicio {
+    background-color: #f0e9dd;
+    border-radius: 15px;
+    padding: 80px 25px;
+    margin-top: 30px;
+}
+
+.inicio h1 {
+    color: #172b46;
+    font-size: 38px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.inicio h4 {
+    color: #b18a52;
+    margin-bottom: 20px;
+}
+
+.inicio p {
+    max-width: 600px;
+    margin: auto;
+    color: #555;
+    font-size: 17px;
+}
+
+.icone-inicio {
+    font-size: 55px;
+    color: #b18a52;
+    display: block;
+    margin-bottom: 20px;
+}
+
+.titulo-secao {
+    color: #172b46;
+    font-weight: bold;
+}

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <title>Acompanhar pedido - Livraria Lisboa</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="paginas.css">
+</head>
+
+<body>
+
+    <nav class="navbar menu navbar-dark">
+        <div class="container d-flex justify-content-between flex-wrap">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <i class="bi bi-book-half"></i> Livraria Lisboa</a>
+                   <a href="historico.html" class="nav-link">
+                      <i class="bi bi-clock-history"></i> Histórico de compras</a>
+                 <a href="pedido.html" class="nav-link">
+        
+
+            <div class="d-flex gap-3">
+                <a class="nav-link text-white" href="index.html"><i class="bi bi-house-door"></i> Início</a>
+                <a class="nav-link text-white" href="login.html"><i class="bi bi-person"></i> Entrar</a>
+                <a class="nav-link text-white" href="carinho.html"><i class="bi bi-cart3"></i> Carrinho</a>
+                <a class="nav-link text-white" href="historico.html"><i class="bi bi-clock-history"></i> Histórico</a>
+                <a class="nav-link text-white" href="pedido.html"><i class="bi bi-box-seam"></i> Acompanhar pedido</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container my-5">
+        <h1 class="pagina-titulo text-center mb-2">
+            <i class="bi bi-truck"></i> Acompanhe seu pedido
+        </h1>
+
+        <p class="text-center text-secondary mb-5">
+            Veja as etapas da sua entrega.
+        </p>
+
+        <div class="painel">
+            <div class="d-flex justify-content-between flex-wrap">
+                <h5 class="fw-bold"><i class="bi bi-receipt"></i> Pedido nº 002</h5>
+                <span class="badge text-bg-warning">Em andamento</span>
+            </div>
+
+            <hr>
+
+            <h5 class="pagina-titulo"><i class="bi bi-book"></i> Produto</h5>
+            <p>Aprendiz de Vilão</p>
+            <p class="preco-final">R$ 44,90</p>
+
+            <hr>
+
+            <h5 class="pagina-titulo mb-3">
+                <i class="bi bi-geo-alt"></i> Status da entrega
+            </h5>
+
+            <div class="etapa">
+                <h6 class="fw-bold">
+                    <i class="bi bi-check-circle-fill text-success"></i> Pedido recebido
+                </h6>
+                <p class="mb-0">O pedido foi registrado.</p>
+            </div>
+
+            <div class="etapa">
+                <h6 class="fw-bold">
+                    <i class="bi bi-check-circle-fill text-success"></i> Pagamento aprovado
+                </h6>
+                <p class="mb-0">O pagamento foi confirmado.</p>
+            </div>
+
+            <div class="etapa">
+                <h6 class="fw-bold">
+                    <i class="bi bi-box-seam"></i> Preparando para envio
+                </h6>
+                <p class="mb-0">Seu pedido está sendo preparado.</p>
+            </div>
+
+            <div class="etapa">
+                <h6 class="fw-bold">
+                    <i class="bi bi-house"></i> Pedido entregue
+                </h6>
+                <p class="mb-0">Etapa aguardando conclusão.</p>
+            </div>
+
+            <a href="historico.html" class="btn botao mt-3">
+                <i class="bi bi-arrow-left"></i> Voltar ao histórico
+            </a>
+        </div>
+    </main>
+
+    <footer class="text-center py-3">
+        <p class="mb-0"><i class="bi bi-book-half"></i> Livraria Lisboa - Histórias que nos levam a outros lugares.</p>
+    </footer>
+
+</body>
+</html>
